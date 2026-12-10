@@ -1,0 +1,61 @@
+Serveur trimmed | setting=n7_attack_g5 | n=7 | rounds=5 | paramètres={'beta': 0.2, 'trimmed_per_side': 1} | log=C:\Programming\Feder\TP4_Robust_Aggregation\logs\n7_attack_g5_trimmed.csv
+[92mINFO [0m:      Starting Flower server, config: num_rounds=5, no round_timeout
+[92mINFO [0m:      Flower ECE: gRPC server running (5 rounds), SSL is disabled
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+[92mINFO [0m:      Evaluating initial global parameters
+[trimmed/n7_attack_g5] round 0 (init) loss=2.3678 acc=0.1377
+[92mINFO [0m:      initial parameters (loss, other metrics): 2.3677857177734376, {'accuracy': 0.1377}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 7 clients (out of 7)
+[92mINFO [0m:      aggregate_fit: received 7 results and 0 failures
+[93mWARNING [0m:   No fit_metrics_aggregation_fn provided
+[trimmed/n7_attack_g5] round 1 loss=3.5718 acc=0.0258 durée=6.56s
+[92mINFO [0m:      fit progress: (1, 3.5718272216796874, {'accuracy': 0.0258}, 24.4008920999986)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 7 clients (out of 7)
+[92mINFO [0m:      aggregate_fit: received 7 results and 0 failures
+[trimmed/n7_attack_g5] round 2 loss=5.9415 acc=0.0108 durée=6.35s
+[92mINFO [0m:      fit progress: (2, 5.941549658203125, {'accuracy': 0.0108}, 35.16328749999957)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 7 clients (out of 7)
+[92mINFO [0m:      aggregate_fit: received 7 results and 0 failures
+[trimmed/n7_attack_g5] round 3 loss=8.6995 acc=0.0055 durée=6.54s
+[92mINFO [0m:      fit progress: (3, 8.69945791015625, {'accuracy': 0.0055}, 46.16247199999634)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 7 clients (out of 7)
+[92mINFO [0m:      aggregate_fit: received 7 results and 0 failures
+[trimmed/n7_attack_g5] round 4 loss=12.5409 acc=0.0030 durée=6.05s
+[92mINFO [0m:      fit progress: (4, 12.5409287109375, {'accuracy': 0.003}, 56.63865359999909)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 7 clients (out of 7)
+[92mINFO [0m:      aggregate_fit: received 7 results and 0 failures
+[trimmed/n7_attack_g5] round 5 loss=17.1752 acc=0.0011 durée=5.87s
+[92mINFO [0m:      fit progress: (5, 17.1752498046875, {'accuracy': 0.0011}, 66.94679370000085)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 5 rounds in 66.95s
+[92mINFO [0m:      History (loss, centralized):
+[92mINFO [0m:      	('\tround 0: 2.3677857177734376\n'
+[92mINFO [0m:      	 '\tround 1: 3.5718272216796874\n'
+[92mINFO [0m:      	 '\tround 2: 5.941549658203125\n'
+[92mINFO [0m:      	 '\tround 3: 8.69945791015625\n'
+[92mINFO [0m:      	 '\tround 4: 12.5409287109375\n'
+[92mINFO [0m:      	 '\tround 5: 17.1752498046875\n')History (metrics, centralized):
+[92mINFO [0m:      	{'accuracy': [(0, 0.1377),
+[92mINFO [0m:      	              (1, 0.0258),
+[92mINFO [0m:      	              (2, 0.0108),
+[92mINFO [0m:      	              (3, 0.0055),
+[92mINFO [0m:      	              (4, 0.003),
+[92mINFO [0m:      	              (5, 0.0011)]}
+[92mINFO [0m:      

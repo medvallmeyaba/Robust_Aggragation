@@ -1,0 +1,61 @@
+Serveur fedavg | setting=attack_g1 | n=5 | rounds=5 | paramètres={} | log=C:\Programming\Feder\TP4_Robust_Aggregation\logs\attack_g1_fedavg.csv
+[92mINFO [0m:      Starting Flower server, config: num_rounds=5, no round_timeout
+[92mINFO [0m:      Flower ECE: gRPC server running (5 rounds), SSL is disabled
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+[92mINFO [0m:      Evaluating initial global parameters
+[fedavg/attack_g1] round 0 (init) loss=2.3678 acc=0.1377
+[92mINFO [0m:      initial parameters (loss, other metrics): 2.3677857177734376, {'accuracy': 0.1377}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[93mWARNING [0m:   No fit_metrics_aggregation_fn provided
+[fedavg/attack_g1] round 1 loss=0.3589 acc=0.9047 durée=7.80s
+[92mINFO [0m:      fit progress: (1, 0.35892820739746095, {'accuracy': 0.9047}, 20.922804699999688)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedavg/attack_g1] round 2 loss=0.3062 acc=0.9124 durée=7.48s
+[92mINFO [0m:      fit progress: (2, 0.3061705039978027, {'accuracy': 0.9124}, 31.55833590000111)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedavg/attack_g1] round 3 loss=0.3079 acc=0.9155 durée=6.94s
+[92mINFO [0m:      fit progress: (3, 0.3079434043884277, {'accuracy': 0.9155}, 41.67062219999934)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedavg/attack_g1] round 4 loss=0.3139 acc=0.9156 durée=6.89s
+[92mINFO [0m:      fit progress: (4, 0.3138892105102539, {'accuracy': 0.9156}, 52.942765300002065)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedavg/attack_g1] round 5 loss=0.3118 acc=0.9149 durée=7.41s
+[92mINFO [0m:      fit progress: (5, 0.3117597755432129, {'accuracy': 0.9149}, 64.92977460000111)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 5 rounds in 64.93s
+[92mINFO [0m:      History (loss, centralized):
+[92mINFO [0m:      	('\tround 0: 2.3677857177734376\n'
+[92mINFO [0m:      	 '\tround 1: 0.35892820739746095\n'
+[92mINFO [0m:      	 '\tround 2: 0.3061705039978027\n'
+[92mINFO [0m:      	 '\tround 3: 0.3079434043884277\n'
+[92mINFO [0m:      	 '\tround 4: 0.3138892105102539\n'
+[92mINFO [0m:      	 '\tround 5: 0.3117597755432129\n')History (metrics, centralized):
+[92mINFO [0m:      	{'accuracy': [(0, 0.1377),
+[92mINFO [0m:      	              (1, 0.9047),
+[92mINFO [0m:      	              (2, 0.9124),
+[92mINFO [0m:      	              (3, 0.9155),
+[92mINFO [0m:      	              (4, 0.9156),
+[92mINFO [0m:      	              (5, 0.9149)]}
+[92mINFO [0m:      

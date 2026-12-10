@@ -1,0 +1,6 @@
+round,loss,accuracy,round_duration_s,timestamp,strategy,setting,params
+1,0.310139,0.912800,4.831,2026-11-06 00:05:56,trimmed,n7_clean,"{""beta"": 0.3, ""trimmed_per_side"": 2}"
+2,0.299623,0.916300,4.840,2026-11-06 00:06:05,trimmed,n7_clean,"{""beta"": 0.3, ""trimmed_per_side"": 2}"
+3,0.296556,0.920600,4.794,2026-11-06 00:06:13,trimmed,n7_clean,"{""beta"": 0.3, ""trimmed_per_side"": 2}"
+4,0.288505,0.921100,4.828,2026-11-06 00:06:21,trimmed,n7_clean,"{""beta"": 0.3, ""trimmed_per_side"": 2}"
+5,0.291094,0.922100,4.845,2026-11-06 00:06:29,trimmed,n7_clean,"{""beta"": 0.3, ""trimmed_per_side"": 2}"

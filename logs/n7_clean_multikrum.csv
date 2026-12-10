@@ -1,0 +1,6 @@
+round,loss,accuracy,round_duration_s,timestamp,strategy,setting,params
+1,0.344251,0.903800,6.467,2026-11-05 23:55:46,multikrum,n7_clean,"{""f"": 2, ""keep"": 2}"
+2,0.340690,0.905900,6.393,2026-11-05 23:55:57,multikrum,n7_clean,"{""f"": 2, ""keep"": 2}"
+3,0.345266,0.904300,6.150,2026-11-05 23:56:07,multikrum,n7_clean,"{""f"": 2, ""keep"": 2}"
+4,0.328684,0.912800,5.935,2026-11-05 23:56:18,multikrum,n7_clean,"{""f"": 2, ""keep"": 2}"
+5,0.325688,0.913000,5.932,2026-11-05 23:56:28,multikrum,n7_clean,"{""f"": 2, ""keep"": 2}"

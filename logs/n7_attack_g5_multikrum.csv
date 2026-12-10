@@ -1,0 +1,6 @@
+round,loss,accuracy,round_duration_s,timestamp,strategy,setting,params
+1,0.349571,0.902300,4.916,2026-11-06 00:02:40,multikrum,n7_attack_g5,"{""f"": 2, ""keep"": 2}"
+2,0.321986,0.910400,4.880,2026-11-06 00:02:48,multikrum,n7_attack_g5,"{""f"": 2, ""keep"": 2}"
+3,0.331969,0.908700,4.804,2026-11-06 00:02:56,multikrum,n7_attack_g5,"{""f"": 2, ""keep"": 2}"
+4,0.326271,0.910100,4.891,2026-11-06 00:03:03,multikrum,n7_attack_g5,"{""f"": 2, ""keep"": 2}"
+5,0.332166,0.912100,4.891,2026-11-06 00:03:11,multikrum,n7_attack_g5,"{""f"": 2, ""keep"": 2}"

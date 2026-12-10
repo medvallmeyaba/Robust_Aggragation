@@ -1,0 +1,61 @@
+Serveur multikrum | setting=clean | n=5 | rounds=5 | paramètres={'f': 1, 'keep': 2} | log=C:\Programming\Feder\TP4_Robust_Aggregation\logs\clean_multikrum.csv
+[92mINFO [0m:      Starting Flower server, config: num_rounds=5, no round_timeout
+[92mINFO [0m:      Flower ECE: gRPC server running (5 rounds), SSL is disabled
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+[92mINFO [0m:      Evaluating initial global parameters
+[multikrum/clean] round 0 (init) loss=2.3678 acc=0.1377
+[92mINFO [0m:      initial parameters (loss, other metrics): 2.3677857177734376, {'accuracy': 0.1377}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[93mWARNING [0m:   No fit_metrics_aggregation_fn provided
+[multikrum/clean] round 1 loss=0.3278 acc=0.9050 durée=7.73s
+[92mINFO [0m:      fit progress: (1, 0.32782619857788087, {'accuracy': 0.905}, 21.199999399999797)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[multikrum/clean] round 2 loss=0.3278 acc=0.9072 durée=7.57s
+[92mINFO [0m:      fit progress: (2, 0.32775759811401367, {'accuracy': 0.9072}, 33.369602899998426)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[multikrum/clean] round 3 loss=0.3310 acc=0.9105 durée=7.72s
+[92mINFO [0m:      fit progress: (3, 0.33096306533813474, {'accuracy': 0.9105}, 45.63153649999731)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[multikrum/clean] round 4 loss=0.3503 acc=0.9036 durée=7.62s
+[92mINFO [0m:      fit progress: (4, 0.3502590942382813, {'accuracy': 0.9036}, 57.792844499999774)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[multikrum/clean] round 5 loss=0.3132 acc=0.9187 durée=7.60s
+[92mINFO [0m:      fit progress: (5, 0.31324621658325197, {'accuracy': 0.9187}, 69.96808410000085)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 5 rounds in 69.97s
+[92mINFO [0m:      History (loss, centralized):
+[92mINFO [0m:      	('\tround 0: 2.3677857177734376\n'
+[92mINFO [0m:      	 '\tround 1: 0.32782619857788087\n'
+[92mINFO [0m:      	 '\tround 2: 0.32775759811401367\n'
+[92mINFO [0m:      	 '\tround 3: 0.33096306533813474\n'
+[92mINFO [0m:      	 '\tround 4: 0.3502590942382813\n'
+[92mINFO [0m:      	 '\tround 5: 0.31324621658325197\n')History (metrics, centralized):
+[92mINFO [0m:      	{'accuracy': [(0, 0.1377),
+[92mINFO [0m:      	              (1, 0.905),
+[92mINFO [0m:      	              (2, 0.9072),
+[92mINFO [0m:      	              (3, 0.9105),
+[92mINFO [0m:      	              (4, 0.9036),
+[92mINFO [0m:      	              (5, 0.9187)]}
+[92mINFO [0m:      

@@ -1,0 +1,61 @@
+Serveur multikrum | setting=attack_g5 | n=5 | rounds=5 | paramètres={'f': 1, 'keep': 2} | log=C:\Programming\Feder\TP4_Robust_Aggregation\logs\attack_g5_multikrum.csv
+[92mINFO [0m:      Starting Flower server, config: num_rounds=5, no round_timeout
+[92mINFO [0m:      Flower ECE: gRPC server running (5 rounds), SSL is disabled
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+[92mINFO [0m:      Evaluating initial global parameters
+[multikrum/attack_g5] round 0 (init) loss=2.3678 acc=0.1377
+[92mINFO [0m:      initial parameters (loss, other metrics): 2.3677857177734376, {'accuracy': 0.1377}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[93mWARNING [0m:   No fit_metrics_aggregation_fn provided
+[multikrum/attack_g5] round 1 loss=0.3458 acc=0.9038 durée=7.79s
+[92mINFO [0m:      fit progress: (1, 0.34578674621582034, {'accuracy': 0.9038}, 21.46870150000177)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[multikrum/attack_g5] round 2 loss=0.3207 acc=0.9124 durée=7.45s
+[92mINFO [0m:      fit progress: (2, 0.3206817626953125, {'accuracy': 0.9124}, 33.58593159999873)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[multikrum/attack_g5] round 3 loss=0.3124 acc=0.9177 durée=7.49s
+[92mINFO [0m:      fit progress: (3, 0.3124005546569824, {'accuracy': 0.9177}, 45.80065360000299)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[multikrum/attack_g5] round 4 loss=0.3358 acc=0.9084 durée=8.10s
+[92mINFO [0m:      fit progress: (4, 0.33575690841674805, {'accuracy': 0.9084}, 178.68783360000089)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[multikrum/attack_g5] round 5 loss=0.3205 acc=0.9130 durée=8.24s
+[92mINFO [0m:      fit progress: (5, 0.32046691360473634, {'accuracy': 0.913}, 190.7631468000036)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 5 rounds in 190.76s
+[92mINFO [0m:      History (loss, centralized):
+[92mINFO [0m:      	('\tround 0: 2.3677857177734376\n'
+[92mINFO [0m:      	 '\tround 1: 0.34578674621582034\n'
+[92mINFO [0m:      	 '\tround 2: 0.3206817626953125\n'
+[92mINFO [0m:      	 '\tround 3: 0.3124005546569824\n'
+[92mINFO [0m:      	 '\tround 4: 0.33575690841674805\n'
+[92mINFO [0m:      	 '\tround 5: 0.32046691360473634\n')History (metrics, centralized):
+[92mINFO [0m:      	{'accuracy': [(0, 0.1377),
+[92mINFO [0m:      	              (1, 0.9038),
+[92mINFO [0m:      	              (2, 0.9124),
+[92mINFO [0m:      	              (3, 0.9177),
+[92mINFO [0m:      	              (4, 0.9084),
+[92mINFO [0m:      	              (5, 0.913)]}
+[92mINFO [0m:      

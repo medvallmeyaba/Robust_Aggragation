@@ -1,0 +1,6 @@
+round,loss,accuracy,round_duration_s,timestamp,strategy,setting,params
+1,0.311748,0.912100,6.016,2026-11-05 23:51:27,fedmedian,n7_clean,{}
+2,0.300378,0.916100,5.972,2026-11-05 23:51:38,fedmedian,n7_clean,{}
+3,0.298167,0.919600,5.982,2026-11-05 23:51:48,fedmedian,n7_clean,{}
+4,0.289047,0.921100,6.422,2026-11-05 23:52:00,fedmedian,n7_clean,{}
+5,0.292483,0.921800,7.725,2026-11-05 23:52:12,fedmedian,n7_clean,{}

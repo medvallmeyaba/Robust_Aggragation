@@ -1,0 +1,6 @@
+round,loss,accuracy,round_duration_s,timestamp,strategy,setting,params
+1,5.231615,0.008600,7.108,2026-11-05 23:02:27,fedavg,attack_g5,{}
+2,9.373973,0.001100,6.268,2026-11-05 23:02:37,fedavg,attack_g5,{}
+3,15.202668,0.000500,6.031,2026-11-05 23:02:46,fedavg,attack_g5,{}
+4,22.426539,0.000500,6.874,2026-11-05 23:02:56,fedavg,attack_g5,{}
+5,31.747187,0.000400,7.112,2026-11-05 23:03:09,fedavg,attack_g5,{}

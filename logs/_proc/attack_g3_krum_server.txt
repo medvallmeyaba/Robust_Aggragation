@@ -1,0 +1,61 @@
+Serveur krum | setting=attack_g3 | n=5 | rounds=5 | paramètres={'f': 1} | log=C:\Programming\Feder\TP4_Robust_Aggregation\logs\attack_g3_krum.csv
+[92mINFO [0m:      Starting Flower server, config: num_rounds=5, no round_timeout
+[92mINFO [0m:      Flower ECE: gRPC server running (5 rounds), SSL is disabled
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+[92mINFO [0m:      Evaluating initial global parameters
+[krum/attack_g3] round 0 (init) loss=2.3678 acc=0.1377
+[92mINFO [0m:      initial parameters (loss, other metrics): 2.3677857177734376, {'accuracy': 0.1377}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[93mWARNING [0m:   No fit_metrics_aggregation_fn provided
+[krum/attack_g3] round 1 loss=0.3836 acc=0.8902 durée=7.49s
+[92mINFO [0m:      fit progress: (1, 0.38358377532958987, {'accuracy': 0.8902}, 20.149955599998066)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[krum/attack_g3] round 2 loss=0.3731 acc=0.8926 durée=7.30s
+[92mINFO [0m:      fit progress: (2, 0.3731342315673828, {'accuracy': 0.8926}, 31.762341500005277)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[krum/attack_g3] round 3 loss=0.3575 acc=0.9029 durée=7.45s
+[92mINFO [0m:      fit progress: (3, 0.3574976287841797, {'accuracy': 0.9029}, 43.7288239000045)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[krum/attack_g3] round 4 loss=0.3952 acc=0.8953 durée=7.35s
+[92mINFO [0m:      fit progress: (4, 0.39516173706054686, {'accuracy': 0.8953}, 55.70046320000256)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[krum/attack_g3] round 5 loss=0.3760 acc=0.8983 durée=7.30s
+[92mINFO [0m:      fit progress: (5, 0.3759521560668945, {'accuracy': 0.8983}, 67.5249169000017)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 5 rounds in 67.53s
+[92mINFO [0m:      History (loss, centralized):
+[92mINFO [0m:      	('\tround 0: 2.3677857177734376\n'
+[92mINFO [0m:      	 '\tround 1: 0.38358377532958987\n'
+[92mINFO [0m:      	 '\tround 2: 0.3731342315673828\n'
+[92mINFO [0m:      	 '\tround 3: 0.3574976287841797\n'
+[92mINFO [0m:      	 '\tround 4: 0.39516173706054686\n'
+[92mINFO [0m:      	 '\tround 5: 0.3759521560668945\n')History (metrics, centralized):
+[92mINFO [0m:      	{'accuracy': [(0, 0.1377),
+[92mINFO [0m:      	              (1, 0.8902),
+[92mINFO [0m:      	              (2, 0.8926),
+[92mINFO [0m:      	              (3, 0.9029),
+[92mINFO [0m:      	              (4, 0.8953),
+[92mINFO [0m:      	              (5, 0.8983)]}
+[92mINFO [0m:      
